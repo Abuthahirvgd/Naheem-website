@@ -9,7 +9,11 @@ const stats = [
 
 export default function Hero() {
   return (
-    <section className="relative min-h-[100dvh] overflow-hidden flex flex-col items-center justify-center pt-24 pb-20 sm:pt-28">
+    <section
+      className="relative min-h-[100dvh] overflow-hidden flex flex-col items-center justify-center pt-24 pb-20 sm:pt-28 bg-cover bg-center"
+      style={{ backgroundImage: "url('/bg.png')" }}
+    >
+      <div className="absolute inset-0 bg-black/50" />
       {/* Background glows */}
       <div className="hero-glow pointer-events-none absolute -left-40 top-10 h-[500px] w-[500px] rounded-full bg-indigo-500/10 blur-[140px]" />
       <div className="hero-glow pointer-events-none absolute -right-40 bottom-10 h-[400px] w-[400px] rounded-full bg-violet-500/10 blur-[120px]" />
@@ -58,7 +62,7 @@ export default function Hero() {
         </div>
 
         {/* Highlight pills */}
-        <ul className="mt-8 flex flex-wrap justify-center gap-x-5 gap-y-2 animate-fade-up animation-delay-400">
+        {/* <ul className="mt-8 flex flex-wrap justify-center gap-x-5 gap-y-2 animate-fade-up animation-delay-400">
           {site.highlights.map((item) => (
             <li key={item} className="flex items-center gap-2 text-sm text-slate-400">
               <svg className="h-4 w-4 shrink-0 text-emerald-400" fill="currentColor" viewBox="0 0 20 20">
@@ -71,7 +75,7 @@ export default function Hero() {
               {item}
             </li>
           ))}
-        </ul>
+        </ul> */}
 
         {/* Divider */}
         <div className="mt-16 border-t border-white/8" />

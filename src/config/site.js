@@ -110,7 +110,7 @@ export const navLinks = [
   { href: '#book', label: 'Book a Call' },
 ]
 
-export const timeSlots = ['09:00', '10:00', '11:00', '14:00', '15:00', '16:00', '17:00']
+export const timeSlots = ['09:00am', '10:00am', '11:00am', '2:00pm', '3:00pm', '4:00pm', '5:00pm']
 
 export function whatsappUrl(message = site.whatsappMessage) {
   return `https://wa.me/${site.phone.replace('+', '')}?text=${encodeURIComponent(message)}`
